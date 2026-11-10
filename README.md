@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rainy-park.gif" alt="Animated ASCII-art scene of a mysterious figure beside a glowing streetlamp in a rainy city park" width="100%">
+  <img src="assets/ship-in-bottle.gif" alt="Animated ASCII-art scene of a sailing ship rocking on waves inside a glass bottle, lit by a candle and a small moon" width="100%">
 </p>
 
 # Nick Pearlstone
