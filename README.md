@@ -10,7 +10,8 @@ CS major at Cornell Engineering.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### Current Project:
+### Current Projects:
 [Hydro-Knight](https://github.com/nickpearlstone/Hydro-Knight) — pose-based drowning detection
+[Cornell Electric Vehicles Autonomy Onboarding](https://github.com/nickpearlstone/auto-onboarding-fa26) - simple perception, planning, and controls for a simulated RC car
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/nick-p-387048361)
